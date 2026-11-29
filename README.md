@@ -356,13 +356,13 @@ Announcements, contributed articles and mentions of Jason Colapietro and Suede A
 - **September 21, 2026** · Gigawatt Group · [Suede AI vs. Profound for Trade Associations](https://gigawattgroup.com/generative-engine-optimization/suede-ai-vs-profound-trade-associations/)
 - **September 20, 2026** · MSN · Suede AI opens SEO cohort with optional AI integration and live agent workflows
 
-  <img src="https://suedeai.ai/press/msn-2026-09-20.webp" alt="MSN article screenshot showing the Suede AI SEO cohort headline and MSN masthead" width="700">
+  <picture><img src="https://suedeai.ai/press/msn-2026-09-20.webp" alt="MSN article screenshot showing the Suede AI SEO cohort headline and MSN masthead" width="700"></picture>
 - **September 16, 2026** · Markets Insider (FinanceWire press release) · [“Award-Winning Developer Jason Colapietro Opens Suede Labs AI’s Long-Awaited SEO Cohort”](https://markets.businessinsider.com/news/currencies/award-winning-developer-jason-colapietro-opens-suede-labs-ai-s-long-awaited-seo-cohort-1036549662)
 - **September 13, 2026** · TechBullion · [Suede Opens Its Widely Anticipated SEO and AI Cohort](https://techbullion.com/suede-opens-its-widely-anticipated-seo-and-ai-cohort/)
 - **July 6, 2026** · Programming Insider · [In the Age of Infinite Content, Spam Is Instant Death](https://programminginsider.com/in-the-age-of-infinite-content-spam-is-instant-death/), by Jason Colapietro
 - **July 3, 2026** · Indie Hackers · In the Age of Infinite Content, Spam Is Instant Death (Indie Hackers), by Jason Colapietro
 
-  <img src="https://suedeai.ai/press/indie-hackers-2026-07-03.webp" alt="Indie Hackers article screenshot: In the Age of Infinite Content, Spam Is Instant Death, by Jason Colapietro, July 3, 2026" width="700">
+  <picture><img src="https://suedeai.ai/press/indie-hackers-2026-07-03.webp" alt="Indie Hackers article screenshot: In the Age of Infinite Content, Spam Is Instant Death, by Jason Colapietro, July 3, 2026" width="700"></picture>
 - **July 2, 2026** · TechBullion · [Suede Labs AI Opens IP Visibility Audit for Brands, Creators, and Founder-Led Companies](https://techbullion.com/suede-labs-ai-opens-ip-visibility-audit-for-brands-creators-and-founder-led-companies/)
 - **May 25, 2026** · TechBullion · [Suede Labs AI Releases iOS Apps, Codex Skills & Musicians Terminal](https://techbullion.com/jason-colapietros-suede-labs-ai-launches-ios-apps/)
 - **May 9, 2026** · Altcoin Investor · [How AI, Blockchain, and On-Chain IP Are Changing Creator Ownership](https://altcoininvestor.com/ai-blockchain-on-chain-ip-creator-ownership/)
