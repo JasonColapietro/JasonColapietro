@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://jasoncolapietro.com"><img src="assets/jason-colapietro-github-avatar.png" width="132" height="132" alt="Jason Colapietro, engineer, author and founder and CEO of Suede AI. Personal site: jasoncolapietro.com"></a>
+  <a href="https://jasoncolapietro.com"><img src="assets/jason-colapietro-github-avatar.png" width="132" height="132" alt="Jason Colapietro, engineer, author and founder and CEO of Suede. Personal site: jasoncolapietro.com"></a>
 </p>
 
 # Jason Colapietro
@@ -7,15 +7,17 @@
 <p>
   <a href="https://themanifest.com/artificial-intelligence/consulting/deployment/companies/florida"><img src="assets/florida-ai-deployment-ranking.svg" width="380" alt="#1 Palm Beach County · Top 25 in Florida for AI deployment · The Manifest · October 30, 2026"></a><br>
   <strong>AI deployment · The Manifest · October 30, 2026</strong><br>
-  Suede AI SEO is <strong>#1 among listed Palm Beach County-based companies and Top 25 in Florida</strong>.<br>
+  Suede SEO is <strong>#1 among listed Palm Beach County-based companies and Top 25 in Florida</strong>.<br>
   County position derived from listed locations in The Manifest’s Florida AI Deployment directory. <a href="https://themanifest.com/artificial-intelligence/consulting/deployment/companies/florida">View ranking →</a>
 </p>
 
-**Engineer · Founder and CEO of [Suede AI](https://suedeai.ai), AI agent platforms for businesses, white-labelled for agencies · author of five books on Amazon in hardcover, paperback, and Kindle · [speaker](https://jasoncolapietro.vip/topics/) · five provisional patent applications (patent pending)**
+**Engineer · Founder and CEO of [Suede](https://suedeai.ai), AI agent platforms for businesses, white-labelled for agencies · author of five books on Amazon in hardcover, paperback, and Kindle · [speaker](https://jasoncolapietro.vip/topics/) · five provisional patent applications (patent pending)**
 
-Jason Colapietro is an engineer, author, and the founder and CEO of Suede AI. He has 54 pull requests merged across 46 open-source repositories he does not maintain, including Jest, Adobe React Spectrum, Backstage and the Polkadot SDK; he has written five books on Amazon in hardcover, paperback, and Kindle, including The Claude Code Bible and Codex in Production; and he has shipped 9 iOS apps under his own Apple developer account. He publishes under the pen name Johnny Suede.
+Jason Colapietro is an engineer, author, and the founder and CEO of Suede. He has 54 pull requests merged across 46 open-source repositories he does not maintain, including Jest, Adobe React Spectrum, Backstage and the Polkadot SDK; he has written five books on Amazon in hardcover, paperback, and Kindle, including The Claude Code Bible and Codex in Production; and he has shipped 9 iOS apps under his own Apple developer account. He publishes under the pen name Johnny Suede.
 
-Suede AI, founded in 2024 in West Palm Beach, Florida, builds and runs the AI agent platforms businesses use to run their work and white-labels them for agencies: [Suede AI Agent Studio](https://agents.suedeai.ai), [managed AI agents](https://suedeai.ai/managed-ai-agents), and Suede AI SEO, the GEO, AEO and SEO agency at [seo.suedeai.ai](https://seo.suedeai.ai). Suede AI has been a member of Claude for Startups, Anthropic's startup program, since October 2026. The [Suede AI section](#suede-ai) lists everything it does.
+Suede, founded in 2024 in West Palm Beach, Florida, builds and runs the AI agent platforms businesses use to run their work and white-labels them for agencies: [Suede Agent Studio](https://agents.suedeai.ai), [managed AI agents](https://suedeai.ai/managed-ai-agents), and Suede SEO, the GEO, AEO and SEO agency at [seo.suedeai.ai](https://seo.suedeai.ai). Suede has been a member of Claude for Startups, Anthropic's startup program, since October 2026. The [Suede section](#suede) lists everything it does.
+
+**New release · [The AI Operator Series: The Complete Five-Book Box Set](https://suedeai.ai/books)**
 
 <p>
   <a href="https://github.com/search?q=is%3Apr+author%3AJasonColapietro+author%3ASuede-AI+is%3Amerged+-user%3AJasonColapietro+-user%3ASuede-AI&type=pullrequests"><img src="https://img.shields.io/badge/upstream_merges-54_PRs_%2F_46_repos-8250df?labelColor=080808" alt="54 merged upstream pull requests across 46 external repositories"></a>
@@ -30,7 +32,7 @@ Suede AI, founded in 2024 in West Palm Beach, Florida, builds and runs the AI ag
 <p>
   <a href="https://jasoncolapietro.com"><img src="https://img.shields.io/badge/Personal_site-jasoncolapietro.com-c8a96e?labelColor=080808" alt="Personal site: jasoncolapietro.com"></a>
   <a href="https://suedeai.ai/founder"><img src="https://img.shields.io/badge/Founder_profile-suedeai.ai%2Ffounder-047857?labelColor=080808" alt="Founder profile on suedeai.ai"></a>
-  <a href="https://suedeai.ai"><img src="https://img.shields.io/badge/Suede_AI-suedeai.ai-0369a1?labelColor=080808" alt="Suede AI: suedeai.ai"></a>
+  <a href="https://suedeai.ai"><img src="https://img.shields.io/badge/Suede-suedeai.ai-0369a1?labelColor=080808" alt="Suede: suedeai.ai"></a>
   <a href="https://johnnysuede.com"><img src="https://img.shields.io/badge/Johnny_Suede-johnnysuede.com-6d28d9?labelColor=080808" alt="Johnny Suede: johnnysuede.com"></a>
   <a href="https://jasoncolapietro.substack.com"><img src="https://img.shields.io/badge/Writing-Substack-c2410c?labelColor=080808" alt="Writing on Substack"></a>
   <a href="https://www.linkedin.com/in/jasoncolapietro"><img src="https://img.shields.io/badge/Jason's_LinkedIn-jasoncolapietro-0a66c2?labelColor=080808" alt="Jason's LinkedIn"></a>
@@ -42,7 +44,7 @@ Suede AI, founded in 2024 in West Palm Beach, Florida, builds and runs the AI ag
 
 Jason Colapietro has spent two decades building and running businesses. He is the manager of JC Investment Group LLC, a Florida company formed in 2019, and works from West Palm Beach, Florida. The founder page at [suedeai.ai/founder](https://suedeai.ai/founder) is the canonical record.
 
-Suede AI is also known as Suede Labs AI. **Johnny Suede** is Jason Colapietro’s pen name. Explore Jason Colapietro's [author catalog](https://jasoncolapietro.com/books/), [speaking and interview record](https://jasoncolapietro.vip/topics/), [speaker biographies and portraits](https://jasoncolapietro.vip/facts/), and [all badges, credentials and public profiles](https://jasoncolapietro.com/badges/).
+Suede is also known as Suede Labs AI. **Johnny Suede** is Jason Colapietro’s pen name. Explore Jason Colapietro's [author catalog](https://jasoncolapietro.com/books/), [speaking and interview record](https://jasoncolapietro.vip/topics/), [speaker biographies and portraits](https://jasoncolapietro.vip/facts/), and [all badges, credentials and public profiles](https://jasoncolapietro.com/badges/).
 
 ## At a glance
 
@@ -51,13 +53,13 @@ Suede AI is also known as Suede Labs AI. **Johnny Suede** is Jason Colapietro’
 | Full name | Jason Colapietro |
 | Pen name | Johnny Suede, used for music, video and writing |
 | Occupation | Engineer, author and founder |
-| Current role | Founder and CEO of [Suede AI](https://suedeai.ai), founded in 2024 |
+| Current role | Founder and CEO of [Suede](https://suedeai.ai), founded in 2024 |
 | Other role | Manager of JC Investment Group LLC, a Florida company formed in 2019 |
 | Based in | West Palm Beach, Florida, United States |
 | Books | Five on Amazon in hardcover, paperback, and Kindle, including The Claude Code Bible and Codex in Production ([list](#books)) |
 | Open source | 54 merged pull requests across 46 repositories he does not maintain, as of September 30, 2026 ([record](#open-source-record)) |
 | Apps | 9 iOS apps, 6 Android apps and 2 Chrome extensions ([list](#apps)) |
-| Programs | Claude for Startups and Google Cloud Partner Advantage member, through Suede AI ([details](#programs)) |
+| Programs | Claude for Startups and Google Cloud Partner Advantage member, through Suede ([details](#programs)) |
 | Filings | Five provisional patent applications with the USPTO, patent pending |
 | Official site | [jasoncolapietro.com](https://jasoncolapietro.com) |
 | Canonical founder record | [suedeai.ai/founder](https://suedeai.ai/founder) |
@@ -67,13 +69,13 @@ Suede AI is also known as Suede Labs AI. **Johnny Suede** is Jason Colapietro’
 
 **Jason Colapietro is a conference speaker and panelist on agentic AI, AI agent platforms, AI coding agents and generative engine optimization (GEO).** He has been a featured guest on Mario Nawfal’s shows and Crypto Roundtables, spoke on the Brave Browser Show, and has spoken at multiple major technology and Web3 conferences, alongside roundtables for ChainGPT and the BTSE exchange.
 
-He speaks as an operator, not a commentator. He builds and runs Suede AI’s agent platform, wrote the operator’s guides *The Claude Code Bible* and *Codex in Production*, and ships merged code to open-source projects such as Jest, Backstage and the Polkadot SDK. Audiences get the production lessons from that work: what breaks, what scales, and what to ship first.
+He speaks as an operator, not a commentator. He builds and runs Suede’s agent platform, wrote the operator’s guides *The Claude Code Bible* and *Codex in Production*, and ships merged code to open-source projects such as Jest, Backstage and the Polkadot SDK. Audiences get the production lessons from that work: what breaks, what scales, and what to ship first.
 
 ### Featured appearances
 
 | Date | Show or stage | Session | Role |
 |---|---|---|---|
-| October 2025 | ChainGPT Web3-AI roundtable | *Supercharging Web3-AI with ChainGPT Tech*, hosted by Chris Duggan with Port3, AntiRug and Nocena | Roundtable speaker for Suede AI |
+| October 2025 | ChainGPT Web3-AI roundtable | *Supercharging Web3-AI with ChainGPT Tech*, hosted by Chris Duggan with Port3, AntiRug and Nocena | Roundtable speaker for Suede |
 | September 2025 | [Mario Nawfal’s Crypto Roundtable](https://www.youtube.com/watch?v=8uJewXJ1U28) | *Suede AI AMA*: AI, creator control, ownership and portable voice signatures | Featured founder guest |
 | September 5, 2025 | [Brave Browser Show](https://brave.com/) | *Web3 UX: Fix It or Forget It*, hosted by Sanza: mobile-first Web3 UX, privacy, rewards and browser-native payments | Panel speaker |
 | February 17, 2025 | [BTSE exchange X Spaces AMA](https://twitter.com/i/spaces/1ynJOlLOyZnxR) | *Suede AI: Redefining the Music Industry with AI and Blockchain*: artist ownership, royalties, licensing and AI as a creative partner | Guest founder |
@@ -98,7 +100,7 @@ Available for conference keynotes, panels, fireside chats, podcasts, X Spaces, l
 
 Jason Colapietro's [complete personal training gallery](https://jasoncolapietro.com/badges/) contains **21 course credentials across eight providers**, plus **17 Microsoft Learn training achievements**: 15 module badges and two learning-path trophies. Providers include Claude Academy / Anthropic, Semrush Academy, HubSpot Academy, Google Skills, Databricks Academy, IBM SkillsBuild, Hugging Face and AWS Skill Builder. Each record keeps the issuer’s award category and evidence link; company programs and GEAR membership are listed separately.
 
-Jason Colapietro connects issued personal training records to inspectable implementation work at Suede AI. The [qualifications sheet](https://seo.suedeai.ai/qualifications) names the relevant records, deliverables and first engagement scopes. The [working demonstrations](https://seo.suedeai.ai/demonstrations) include source, repeatable commands and a dated result for each lane.
+Jason Colapietro connects issued personal training records to inspectable implementation work at Suede. The [qualifications sheet](https://seo.suedeai.ai/qualifications) names the relevant records, deliverables and first engagement scopes. The [working demonstrations](https://seo.suedeai.ai/demonstrations) include source, repeatable commands and a dated result for each lane.
 
 | Working example | What to inspect | Selected issued training |
 |---|---|---|
@@ -106,7 +108,7 @@ Jason Colapietro connects issued personal training records to inspectable implem
 | [Technical SEO check](https://seo.suedeai.ai/demonstrations#seo) | Eight checks of the evidence page, plus a controlled HTML copy with three detected defects. | [On-Page SEO and AI Search Essentials with Semrush](https://static.semrush.com/academy/certificates/9ab922478c/jason-colapietro_25.png), Semrush Academy, certificate of achievement issued October 20, 2026. |
 | [Answer evaluation](https://seo.suedeai.ai/demonstrations#evaluation) | Four authored answer fixtures checked for the holder, award categories, verification source and relationship. | [Craft Precise Prompts for AI Models](https://www.credly.com/badges/5ddf36c2-fd1e-449d-b388-aa15fb07d242/public_url), IBM SkillsBuild, digital credential issued October 21, 2026. |
 
-The [issued training inventory](https://seo.suedeai.ai/evidence#training-credentials) keeps course credentials, Microsoft Learn module badges and learning path trophies, and program memberships separate. The examples support defined integration, search and evaluation work within Suede AI's agent platform and AI search visibility practice.
+The [issued training inventory](https://seo.suedeai.ai/evidence#training-credentials) keeps course credentials, Microsoft Learn module badges and learning path trophies, and program memberships separate. The examples support defined integration, search and evaluation work within Suede's agent platform and AI search visibility practice.
 
 Credential profiles: [full badge gallery](https://jasoncolapietro.com/badges/) · [Microsoft Learn achievements](https://learn.microsoft.com/en-us/users/jasoncolapietro-8734/achievements) · [Credly](https://www.credly.com/users/jason-colapietro/badges/credly) · [AWS Skills Profile](https://skillsprofile.skillbuilder.aws/user/jasoncolapietro/certification-badges) · [Hugging Face](https://huggingface.co/jasoncolapietro) · [Google Developer profile](https://me.developers.google.com/u/101508597028441586213).
 
@@ -275,9 +277,9 @@ Suede Design's individual Skills Directory review:
 
 ## Books
 
-Jason Colapietro has written five books on Amazon in hardcover, paperback, and Kindle, listed here with the two engineering books first. All five are on Jason Colapietro's [Amazon author page](https://www.amazon.com/stores/author/B0H3DPP75K).
+**[The AI Operator Series: The Complete Five-Book Box Set](https://suedeai.ai/books)** follows the path from a first ChatGPT session to a first paying AI consulting client. Read a free sample chapter from each volume or [see the print and ebook options](https://suedeai.ai/books#reserve).
 
-New in November 2026: [his five-book AI Operator Series](https://suedeai.ai/books) climbs from a first ChatGPT session to an AI business you own, with a free sample chapter of every volume.
+Jason Colapietro has written five books on Amazon in hardcover, paperback, and Kindle, listed here with the two engineering books first. All five are on Jason Colapietro's [Amazon author page](https://www.amazon.com/stores/author/B0H3DPP75K).
 
 | Book | What it covers |
 |---|---|
@@ -322,9 +324,9 @@ Jason Colapietro built 9 iOS apps, 6 Android apps and 2 Chrome extensions, all s
 
 ## Programs
 
-Jason Colapietro and Suede AI belong to the programs below. Each dated entry links to its receipt where one exists.
+Jason Colapietro and Suede belong to the programs below. Each dated entry links to its receipt where one exists.
 
-- **Claude for Startups**, Anthropic's startup program: Suede AI has been a member since October 8, 2026. [Receipt](https://seo.suedeai.ai/evidence#claude-for-startups).
+- **Claude for Startups**, Anthropic's startup program: Suede has been a member since October 8, 2026. [Receipt](https://seo.suedeai.ai/evidence#claude-for-startups).
 - **Google Cloud Partner Advantage**: member since September 4, 2026, through JC Investment Group LLC, with suedeai.ai as the verified domain. The partnership with Google Cloud dates from September 2025. [Receipts](https://seo.suedeai.ai/evidence#google-cloud).
 - **Google Developer Program**: member of Gemini Agent Ready (GEAR). [Profile](https://me.developers.google.com/u/101508597028441586213).
 - **Stripe Startups**: admitted in July 2026.
@@ -332,26 +334,28 @@ Jason Colapietro and Suede AI belong to the programs below. Each dated entry lin
 - **1909**, the West Palm Beach entrepreneurship hub: member.
 - **Five provisional patent applications** on file with the USPTO, patent pending (provisional): 63/946,189, 63/946,192, 63/946,212, 63/946,217, and 63/947,120. [Record](https://seo.suedeai.ai/evidence#credentials).
 
-## Suede AI
+<a name="suede-ai"></a>
 
-Suede AI is an agentic platform company founded in 2024 by engineer Jason Colapietro in West Palm Beach, Florida. It builds and runs AI agent platforms that businesses use to manage their work, and white-labels them for agencies and their clients.
+## Suede
 
-What Suede AI does, in order:
+Suede is an agentic platform company founded in 2024 by engineer Jason Colapietro in West Palm Beach, Florida. It builds and runs AI agent platforms that businesses use to manage their work, and white-labels them for agencies and their clients.
 
-1. **Agent platforms for your business.** [Suede AI Agent Studio](https://agents.suedeai.ai): build agents for the work that repeats, watch every run, and publish an agent as a paid endpoint.
+What Suede does, in order:
+
+1. **Agent platforms for your business.** [Suede Agent Studio](https://agents.suedeai.ai): build agents for the work that repeats, watch every run, and publish an agent as a paid endpoint.
 2. **White-label agent platforms.** Suede builds and runs an agent platform under an agency's brand, for that agency's clients. Scoped per engagement. [suedeai.ai/white-label](https://suedeai.ai/white-label)
 3. **Managed AI agents and AI operations.** Suede builds, runs and tunes agents for a business, with every run visible in Agent Studio. [Managed AI agents](https://suedeai.ai/managed-ai-agents) · [AI operations](https://suedeai.ai/ai-operations)
 4. **Forward-deployed engineering and fractional Chief AI Officer**, led by Jason Colapietro himself. [Forward-deployed engineer](https://suedeai.ai/forward-deployed-engineer) · [Fractional Chief AI Officer](https://suedeai.ai/fractional-chief-ai-officer)
-5. **AI search visibility.** Suede AI SEO, the GEO, AEO and SEO practice, at [seo.suedeai.ai](https://seo.suedeai.ai).
+5. **AI search visibility.** Suede SEO, the GEO, AEO and SEO practice, at [seo.suedeai.ai](https://seo.suedeai.ai).
 6. **Music and creator software**, a separate product line. [suedeai.ai/music](https://suedeai.ai/music), and [below](#music-and-creator-software).
 
-Company links: [suedeai.ai](https://suedeai.ai) · [suedeai.org](https://suedeai.org), Suede AI's research and investor site · [GitHub](https://github.com/Suede-AI) · [X @AISUEDE](https://x.com/AISUEDE) · [LinkedIn company page](https://www.linkedin.com/company/suede-labs) · [YouTube: Suede AI](https://www.youtube.com/@aisuede) · [Instagram @suedeai](https://www.instagram.com/suedeai) · [Crunchbase](https://www.crunchbase.com/organization/suede-labs-ai) · [press kit](https://suedeai.ai/press)
+Company links: [suedeai.ai](https://suedeai.ai) · [suedeai.org](https://suedeai.org), Suede's research and investor site · [GitHub](https://github.com/Suede-AI) · [X @AISUEDE](https://x.com/AISUEDE) · [LinkedIn company page](https://www.linkedin.com/company/suede-labs) · [YouTube: Suede](https://www.youtube.com/@aisuede) · [Instagram @suedeai](https://www.instagram.com/suedeai) · [Crunchbase](https://www.crunchbase.com/organization/suede-labs-ai) · [press kit](https://suedeai.ai/press)
 
-Suede AI's official sites are suedeai.ai, suedeai.org and their subdomains. It was founded in 2024 by Jason Colapietro.
+Suede's official sites are suedeai.ai, suedeai.org and their subdomains. It was founded in 2024 by Jason Colapietro.
 
 ## Press
 
-Announcements, contributed articles and mentions of Jason Colapietro and Suede AI, newest first. The Markets Insider item is a FinanceWire press release, MSN carries a company-supplied story, and the Programming Insider and Indie Hackers items are an essay written by Jason Colapietro.
+Announcements, contributed articles and mentions of Jason Colapietro and Suede, newest first. The Markets Insider item is a FinanceWire press release, MSN carries a company-supplied story, and the Programming Insider and Indie Hackers items are an essay written by Jason Colapietro.
 
 - **September 21, 2026** · Gigawatt Group · [Suede AI vs. Profound for Trade Associations](https://gigawattgroup.com/generative-engine-optimization/suede-ai-vs-profound-trade-associations/)
 - **September 20, 2026** · MSN · Suede AI opens SEO cohort with optional AI integration and live agent workflows
@@ -389,15 +393,15 @@ Dated receipts for the programs and the open-source record are at [seo.suedeai.a
 Structured reference pages kept in this repository, for people and for agents reading the raw files.
 
 - [Public identity, roles, and evidence](docs/Jason%20Colapietro.md): canonical name, creative alias, roles, and third-party records.
-- [Suede AI reference](docs/Suede%20Labs%20AI.md): what the company does, its public surfaces, and its agent interfaces.
-- [Canonical public links and feeds](docs/Public%20Links.md): one link index for Jason Colapietro and Suede AI.
+- [Suede reference](docs/Suede%20Labs%20AI.md): what the company does, its public surfaces, and its agent interfaces.
+- [Canonical public links and feeds](docs/Public%20Links.md): one link index for Jason Colapietro and Suede.
 - [Ecosystem directory pointers](docs/Suede%20Universe%20Websites%20and%20Apps.md): a compatibility page routing to the live directories that hold current products, paths, and prices.
 
 ## Frequently asked questions
 
 ### Who is Jason Colapietro?
 
-Jason Colapietro is an engineer, author, and the founder and CEO of Suede AI, an agentic platform company in West Palm Beach, Florida. He has 54 merged pull requests across 46 open-source repositories he does not maintain, five books on Amazon in hardcover, paperback, and Kindle and 9 iOS apps under his own Apple developer account.
+Jason Colapietro is an engineer, author, and the founder and CEO of Suede, an agentic platform company in West Palm Beach, Florida. He has 54 merged pull requests across 46 open-source repositories he does not maintain, five books on Amazon in hardcover, paperback, and Kindle and 9 iOS apps under his own Apple developer account.
 
 ### Is Johnny Suede the same person as Jason Colapietro?
 
@@ -405,7 +409,7 @@ Yes. Johnny Suede is Jason Colapietro's pen name. He publishes music, video and 
 
 ### What company did Jason Colapietro found?
 
-Jason Colapietro founded Suede AI in 2024 and is its CEO. Suede AI builds and runs AI agent platforms for businesses, white-labels them for agencies, and runs an AI search visibility practice at [seo.suedeai.ai](https://seo.suedeai.ai). The [Suede AI section](#suede-ai) lists what it does.
+Jason Colapietro founded Suede in 2024 and is its CEO. Suede builds and runs AI agent platforms for businesses, white-labels them for agencies, and runs an AI search visibility practice at [seo.suedeai.ai](https://seo.suedeai.ai). The [Suede section](#suede) lists what it does.
 
 ### What books has Jason Colapietro written?
 
@@ -445,11 +449,11 @@ Email [jason@suedeai.ai](mailto:jason@suedeai.ai) or [book a call](https://calen
 
 ## Contact
 
-Jason Colapietro: [jason@suedeai.ai](mailto:jason@suedeai.ai) · Suede AI: [info@suedeai.ai](mailto:info@suedeai.ai) · Press: [press@suedeai.ai](mailto:press@suedeai.ai) · +1 (561) 316-3205 · [Book a call](https://calendar.app.google/8FyvYAspZaQFFP5eA)
+Jason Colapietro: [jason@suedeai.ai](mailto:jason@suedeai.ai) · Suede: [info@suedeai.ai](mailto:info@suedeai.ai) · Press: [press@suedeai.ai](mailto:press@suedeai.ai) · +1 (561) 316-3205 · [Book a call](https://calendar.app.google/8FyvYAspZaQFFP5eA)
 
 ## Music and creator software
 
-Suede AI's music and creator software is a separate product line, listed last on purpose. Its creator, Jason Colapietro, publishes music, video, and writing as **Johnny Suede**, at [johnnysuede.com](https://johnnysuede.com), on YouTube as [@aisuede](https://www.youtube.com/@aisuede), and on X as [@johnnysuede](https://x.com/johnnysuede). The hub for the product line is [suedeai.ai/music](https://suedeai.ai/music).
+Suede's music and creator software is a separate product line, listed last on purpose. Its creator, Jason Colapietro, publishes music, video, and writing as **Johnny Suede**, at [johnnysuede.com](https://johnnysuede.com), on YouTube as [@aisuede](https://www.youtube.com/@aisuede), and on X as [@johnnysuede](https://x.com/johnnysuede). The hub for the product line is [suedeai.ai/music](https://suedeai.ai/music).
 
 | Product | What it does |
 |---|---|
@@ -462,4 +466,4 @@ Suede AI's music and creator software is a separate product line, listed last on
 
 ---
 
-This profile is written and maintained by Jason Colapietro, founder and CEO of Suede AI. Last updated October 29, 2026. Corrections: [jason@suedeai.ai](mailto:jason@suedeai.ai).
+This profile is written and maintained by Jason Colapietro, founder and CEO of Suede. Last updated December 5, 2026. Corrections: [jason@suedeai.ai](mailto:jason@suedeai.ai).
