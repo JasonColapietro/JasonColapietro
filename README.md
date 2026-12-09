@@ -13,7 +13,7 @@
 
 **Engineer · Founder and CEO of [Suede](https://suedeai.ai), AI agent platforms for businesses, white-labelled for agencies · author of five books on Amazon in hardcover, paperback, and Kindle · [speaker](https://jasoncolapietro.vip/topics/) · five provisional patent applications (patent pending)**
 
-Jason Colapietro is an engineer, author, and the founder and CEO of Suede. He has 54 pull requests merged across 46 open-source repositories he does not maintain, including Jest, Adobe React Spectrum, Backstage and the Polkadot SDK; he has written five books on Amazon in hardcover, paperback, and Kindle, including The Claude Code Bible and Codex in Production; and he has shipped 11 iOS apps under his own Apple developer account. He publishes under the pen name Johnny Suede.
+Jason Colapietro is an engineer, author, and the founder and CEO of Suede. He has 54 pull requests merged across 46 open-source repositories he does not maintain, including Jest, Adobe React Spectrum, Backstage and the Polkadot SDK; he has written five books on Amazon in hardcover, paperback, and Kindle, including The Claude Code Bible and Codex in Production; and he has shipped 12 iOS apps under his own Apple developer account. He publishes under the pen name Johnny Suede.
 
 Suede, founded in 2024 in West Palm Beach, Florida, builds and runs the AI agent platforms businesses use to run their work and white-labels them for agencies: [Suede Agent Studio](https://agents.suedeai.ai), [managed AI agents](https://suedeai.ai/managed-ai-agents), and Suede SEO, the GEO, AEO and SEO agency at [seo.suedeai.ai](https://seo.suedeai.ai). Suede has been a member of Claude for Startups, Anthropic's startup program, since October 2026. The [Suede section](#suede) lists everything it does.
 
@@ -22,7 +22,7 @@ Suede, founded in 2024 in West Palm Beach, Florida, builds and runs the AI agent
 <p>
   <a href="https://github.com/search?q=is%3Apr+author%3AJasonColapietro+author%3ASuede-AI+is%3Amerged+-user%3AJasonColapietro+-user%3ASuede-AI&type=pullrequests"><img src="https://img.shields.io/badge/upstream_merges-54_PRs_%2F_46_repos-8250df?labelColor=080808" alt="54 merged upstream pull requests across 46 external repositories"></a>
   <a href="#books"><img src="https://img.shields.io/badge/books-5_hardcover_paperback_Kindle-ff9900?labelColor=080808" alt="5 books on Amazon in hardcover, paperback, and Kindle"></a>
-  <a href="https://apps.apple.com/us/developer/jason-colapietro/id1895958699"><img src="https://img.shields.io/badge/iOS_apps-11-c8a96e?labelColor=080808" alt="11 iOS apps"></a>
+  <a href="https://apps.apple.com/us/developer/jason-colapietro/id1895958699"><img src="https://img.shields.io/badge/iOS_apps-12-c8a96e?labelColor=080808" alt="12 iOS apps"></a>
   <a href="#apps"><img src="https://img.shields.io/badge/Android_apps-8-3ddc84?labelColor=080808" alt="8 Android apps"></a>
   <a href="#training-connected-to-working-examples"><img src="https://img.shields.io/badge/credentials-21_courses_%2B_17_Microsoft_Learn-c8a96e?labelColor=080808" alt="21 course credentials and 17 Microsoft Learn achievements"></a>
   <a href="#programs"><img src="https://img.shields.io/badge/Claude_for_Startups-member-d97757?labelColor=080808" alt="Member of Claude for Startups, Anthropic's startup program"></a>
@@ -58,7 +58,7 @@ Suede is also known as Suede Labs AI. **Johnny Suede** is Jason Colapietro’s p
 | Based in | West Palm Beach, Florida, United States |
 | Books | Five on Amazon in hardcover, paperback, and Kindle, including The Claude Code Bible and Codex in Production ([list](#books)) |
 | Open source | 54 merged pull requests across 46 repositories he does not maintain, as of September 30, 2026 ([record](#open-source-record)) |
-| Apps | 11 iOS apps, 8 Android apps and 2 Chrome extensions: 21 live store listings ([list](#apps)) |
+| Apps | 12 iOS apps, 8 Android apps and 2 Chrome extensions: 22 live store listings ([list](#apps)) |
 | Programs | Claude for Startups and Google Cloud Partner Advantage member, through Suede ([details](#programs)) |
 | Filings | Five provisional patent applications with the USPTO, patent pending |
 | Official site | [jasoncolapietro.com](https://jasoncolapietro.com) |
@@ -300,10 +300,11 @@ Jason Colapietro's writing: [Substack](https://jasoncolapietro.substack.com), in
 
 ## Apps
 
-Jason Colapietro has 21 live store listings: 11 iOS apps, 8 Android apps and 2 Chrome extensions, all shipped under his own developer accounts. They are counted as platform listings, so the Android editions overlap the iOS ones: eleven on the App Store, eight on Google Play, two on the Chrome Web Store. Apple's [developer page for Jason Colapietro](https://apps.apple.com/us/developer/jason-colapietro/id1895958699) is the canonical iOS list, and his [Google Play developer page](https://play.google.com/store/apps/dev?id=5564824288965998285) is the canonical Android list.
+Jason Colapietro has 22 live store listings: 12 iOS apps, 8 Android apps and 2 Chrome extensions, all shipped under his own developer accounts. They are counted as platform listings, so the Android editions overlap the iOS ones: twelve on the App Store, eight on Google Play, two on the Chrome Web Store. Apple's [developer page for Jason Colapietro](https://apps.apple.com/us/developer/jason-colapietro/id1895958699) is the canonical iOS list, and his [Google Play developer page](https://play.google.com/store/apps/dev?id=5564824288965998285) is the canonical Android list.
 
 | App | Platform | First released |
 |---|---|---|
+| [Suede AI Generator](https://apps.apple.com/us/app/suede-ai-generator/id6765461286) | iOS | May 7, 2026 |
 | [Suede Guitar Tuner & Studio](https://apps.apple.com/us/app/suede-guitar-tuner-studio/id6767552764) | iOS | May 11, 2026 |
 | [Suede Voice: Singing Coach](https://apps.apple.com/us/app/suede-voice-singing-coach/id6767763231) | iOS | May 15, 2026 |
 | [Suede Social: Guitar Forum](https://apps.apple.com/us/app/suede-social-guitar-forum/id6770668793) | iOS | June 12, 2026 |
@@ -405,7 +406,7 @@ Structured reference pages kept in this repository, for people and for agents re
 
 ### Who is Jason Colapietro?
 
-Jason Colapietro is an engineer, author, and the founder and CEO of Suede, an agentic platform company in West Palm Beach, Florida. He has 54 merged pull requests across 46 open-source repositories he does not maintain, five books on Amazon in hardcover, paperback, and Kindle and 11 iOS apps under his own Apple developer account.
+Jason Colapietro is an engineer, author, and the founder and CEO of Suede, an agentic platform company in West Palm Beach, Florida. He has 54 merged pull requests across 46 open-source repositories he does not maintain, five books on Amazon in hardcover, paperback, and Kindle and 12 iOS apps under his own Apple developer account.
 
 ### Is Johnny Suede the same person as Jason Colapietro?
 
@@ -429,7 +430,7 @@ Jason Colapietro created [Suede Creator Skills](https://github.com/JasonColapiet
 
 ### What apps has Jason Colapietro built?
 
-Jason Colapietro has shipped 11 iOS apps, 8 Android apps and 2 Chrome extensions, 21 live store listings in all, including Suede Agent Studio, Suede Strength, StoryBeam Kids, GuitarHub and Suede Voice. Apple's developer page under his name is the canonical iOS list. See [Apps](#apps).
+Jason Colapietro has shipped 12 iOS apps, 8 Android apps and 2 Chrome extensions, 22 live store listings in all, including Suede Agent Studio, Suede Strength, StoryBeam Kids, GuitarHub and Suede Voice. Apple's developer page under his name is the canonical iOS list. See [Apps](#apps).
 
 ### Does Jason Colapietro have any patents?
 

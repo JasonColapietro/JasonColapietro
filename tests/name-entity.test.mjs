@@ -207,7 +207,7 @@ test("profile counts agree with the badges and with what the file lists", async 
   assert.equal(ios, occurrences(/\| iOS \|/g), "iOS badge vs Apps table rows");
   assert.equal(android, occurrences(/\| Android \|/g), "Android badge vs Apps table rows");
   // The apps line is the identity spec's consistency value (v2, 2026-10-19),
-  // written the same way on every surface: "11 iOS apps, 8 Android apps and 2
+  // written the same way on every surface: "12 iOS apps, 8 Android apps and 2
   // Chrome extensions".
   assert.match(readme, new RegExp(`${ios} iOS apps, ${android} Android apps and ${chrome} Chrome extensions`),
     "the canonical apps line vs the iOS and Android badges and the Chrome rows");
@@ -514,7 +514,7 @@ test("identity spec v2: retired claims stay off every claim surface", async () =
 test("identity spec v2: the profile leads with the founder line and describes Suede AI canonically", async () => {
   const readme = await read("README.md");
   const FOUNDER_ONE_LINER =
-    "Jason Colapietro is an engineer, author, and the founder and CEO of Suede. He has 54 pull requests merged across 46 open-source repositories he does not maintain, including Jest, Adobe React Spectrum, Backstage and the Polkadot SDK; he has written five books on Amazon in hardcover, paperback, and Kindle, including The Claude Code Bible and Codex in Production; and he has shipped 11 iOS apps under his own Apple developer account. He publishes under the pen name Johnny Suede.";
+    "Jason Colapietro is an engineer, author, and the founder and CEO of Suede. He has 54 pull requests merged across 46 open-source repositories he does not maintain, including Jest, Adobe React Spectrum, Backstage and the Polkadot SDK; he has written five books on Amazon in hardcover, paperback, and Kindle, including The Claude Code Bible and Codex in Production; and he has shipped 12 iOS apps under his own Apple developer account. He publishes under the pen name Johnny Suede.";
   const COMPANY_ONE_LINER =
     "Suede is an agentic platform company founded in 2024 by engineer Jason Colapietro in West Palm Beach, Florida. It builds and runs AI agent platforms that businesses use to manage their work, and white-labels them for agencies and their clients.";
 
