@@ -207,7 +207,7 @@ test("profile counts agree with the badges and with what the file lists", async 
   assert.equal(ios, occurrences(/\| iOS \|/g), "iOS badge vs Apps table rows");
   assert.equal(android, occurrences(/\| Android \|/g), "Android badge vs Apps table rows");
   // The apps line is the identity spec's consistency value (v2, 2026-10-19),
-  // written the same way on every surface: "9 iOS apps, 6 Android apps and 2
+  // written the same way on every surface: "11 iOS apps, 8 Android apps and 2
   // Chrome extensions".
   assert.match(readme, new RegExp(`${ios} iOS apps, ${android} Android apps and ${chrome} Chrome extensions`),
     "the canonical apps line vs the iOS and Android badges and the Chrome rows");
@@ -514,9 +514,9 @@ test("identity spec v2: retired claims stay off every claim surface", async () =
 test("identity spec v2: the profile leads with the founder line and describes Suede AI canonically", async () => {
   const readme = await read("README.md");
   const FOUNDER_ONE_LINER =
-    "Jason Colapietro is an engineer, author, and the founder and CEO of Suede AI. He has 54 pull requests merged across 46 open-source repositories he does not maintain, including Jest, Adobe React Spectrum, Backstage and the Polkadot SDK; he has written five books on Amazon in hardcover, paperback, and Kindle, including The Claude Code Bible and Codex in Production; and he has shipped 9 iOS apps under his own Apple developer account. He publishes under the pen name Johnny Suede.";
+    "Jason Colapietro is an engineer, author, and the founder and CEO of Suede. He has 54 pull requests merged across 46 open-source repositories he does not maintain, including Jest, Adobe React Spectrum, Backstage and the Polkadot SDK; he has written five books on Amazon in hardcover, paperback, and Kindle, including The Claude Code Bible and Codex in Production; and he has shipped 11 iOS apps under his own Apple developer account. He publishes under the pen name Johnny Suede.";
   const COMPANY_ONE_LINER =
-    "Suede AI is an agentic platform company founded in 2024 by engineer Jason Colapietro in West Palm Beach, Florida. It builds and runs AI agent platforms that businesses use to manage their work, and white-labels them for agencies and their clients.";
+    "Suede is an agentic platform company founded in 2024 by engineer Jason Colapietro in West Palm Beach, Florida. It builds and runs AI agent platforms that businesses use to manage their work, and white-labels them for agencies and their clients.";
 
   assert.ok(readme.includes(FOUNDER_ONE_LINER), "the README carries the founder one-liner verbatim");
   assert.ok(readme.includes(COMPANY_ONE_LINER), "the README carries the company one-liner verbatim");
@@ -525,8 +525,8 @@ test("identity spec v2: the profile leads with the founder line and describes Su
   const firstSection = readme.indexOf("\n## ");
   assert.ok(readme.indexOf(FOUNDER_ONE_LINER) < firstSection, "the founder one-liner opens the page");
   const sections = [...readme.matchAll(/^## (.+)$/gm)].map((m) => m[1]);
-  const order = ["Open-source record", "Books", "Apps", "Programs", "Suede AI"];
+  const order = ["Open-source record", "Books", "Apps", "Programs", "Suede"];
   assert.deepEqual(sections.filter((s) => order.includes(s)), order, "the proof sections run in spec order");
   const music = sections.indexOf("Music and creator software");
-  assert.ok(music > sections.indexOf("Suede AI"), "music and creator software follows Suede AI");
+  assert.ok(music > sections.indexOf("Suede"), "music and creator software follows Suede");
 });

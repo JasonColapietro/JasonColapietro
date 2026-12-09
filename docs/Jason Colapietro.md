@@ -15,7 +15,7 @@ Jason Colapietro is an engineer, author, and the founder and CEO of [Suede AI](h
 | Based in | West Palm Beach, Florida, United States |
 | Books | Five on Amazon Kindle ([list](#books-by-jason-colapietro)) |
 | Open source | 54 merged pull requests across 46 repositories he does not maintain, as of September 30, 2026 ([record](#open-source-record)) |
-| Apps | 9 iOS apps, 6 Android apps and 2 Chrome extensions, shipped under his own developer accounts |
+| Apps | 11 iOS apps, 8 Android apps and 2 Chrome extensions (21 live store listings), shipped under his own developer accounts |
 | Filings | Five provisional patent applications with the USPTO, patent pending |
 | Programs | Suede AI is a member of Claude for Startups, Anthropic's startup program, and of Google Cloud Partner Advantage |
 
@@ -134,4 +134,4 @@ Email [jason@suedeai.ai](mailto:jason@suedeai.ai). Press requests go to [press@s
 - [Canonical public links and feeds](./Public%20Links.md)
 - [Suede AI platform reference](./Suede%20Labs%20AI.md)
 
-Written and maintained by Jason Colapietro. Content last updated: October 27, 2026. Last reviewed against the linked public sources: July 17, 2026. Entries added or changed since that date match the profile README but have not been independently re-verified.
+Written and maintained by Jason Colapietro. Content last updated: December 9, 2026. Last reviewed against the linked public sources: July 17, 2026. Entries added or changed since that date match the profile README but have not been independently re-verified.
