@@ -19,7 +19,7 @@ cannot disambiguate "Johnny Suede" from the 1991 film.
 |---|---|---|---|
 | Suede AI | Instagram `@suedeai` | [instagram.com/suedeai](https://www.instagram.com/suedeai) | Live. In the Organization `sameAs` of ~18 owned hosts. |
 | Suede Sing | Instagram `@suedesingapp` | [instagram.com/suedesingapp](https://www.instagram.com/suedesingapp) | Live, verified August 27, 2026. The only Suede Sing account. |
-| StoryBeam Kids | Instagram `@storybeampodcast` | [instagram.com/storybeampodcast](https://www.instagram.com/storybeampodcast) | Live. App and podcast, not Suede-branded. |
+| StoryBeam Kids | Instagram `@storybeampodcast` | [instagram.com/storybeampodcast](https://www.instagram.com/storybeampodcast) | Live. The account for the StoryBeam Kids app, a Suede app, and its podcast. |
 | Suede AI | Facebook Page "Suede Labs AI" | Numeric ID `61584534847516` | Live, **no vanity username claimed**. Used only for commenting; no original Page posts with reach. |
 
 Jason's personal Facebook profile and a dormant "Johnny Suede" Facebook profile also exist.
