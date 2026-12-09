@@ -300,7 +300,7 @@ Jason Colapietro's writing: [Substack](https://jasoncolapietro.substack.com), in
 
 ## Apps
 
-Jason Colapietro has 22 live store listings: 12 iOS apps, 8 Android apps and 2 Chrome extensions, all shipped under his own developer accounts. They are counted as platform listings, so the Android editions overlap the iOS ones: twelve on the App Store, eight on Google Play, two on the Chrome Web Store. Apple's [developer page for Jason Colapietro](https://apps.apple.com/us/developer/jason-colapietro/id1895958699) is the canonical iOS list, and his [Google Play developer page](https://play.google.com/store/apps/dev?id=5564824288965998285) is the canonical Android list.
+Jason Colapietro has 22 live store listings: 12 iOS apps, 8 Android apps and 2 Chrome extensions, and every one is a Suede app: twelve on the App Store, eight on Google Play, two on the Chrome Web Store. Apple's [developer page for Jason Colapietro](https://apps.apple.com/us/developer/jason-colapietro/id1895958699) is the canonical iOS list, and his [Google Play developer page](https://play.google.com/store/apps/dev?id=5564824288965998285) is the canonical Android list.
 
 | App | Platform | First released |
 |---|---|---|
@@ -360,25 +360,38 @@ Suede's official sites are suedeai.ai, suedeai.org and their subdomains. It was 
 
 ## Press
 
-Announcements, contributed articles and mentions of Jason Colapietro and Suede, newest first. The Markets Insider item is a FinanceWire press release, MSN carries a company-supplied story, and the Programming Insider and Indie Hackers items are an essay written by Jason Colapietro.
+Announcements, contributed articles and mentions of Jason Colapietro and Suede, newest first. The Markets Insider item is a FinanceWire press release, MSN carries a company-supplied story, the Programming Insider and Indie Hackers items are an essay written by Jason Colapietro, and the Altcoin Investor article is by Jason Colapietro.
 
 - **September 21, 2026** · Gigawatt Group · [Suede AI vs. Profound for Trade Associations](https://gigawattgroup.com/generative-engine-optimization/suede-ai-vs-profound-trade-associations/)
 - **September 20, 2026** · MSN · Suede AI opens SEO cohort with optional AI integration and live agent workflows
 
   <picture><img src="https://suedeai.ai/press/msn-2026-09-20.webp" alt="MSN article screenshot showing the Suede AI SEO cohort headline and MSN masthead" width="700"></picture>
 - **September 16, 2026** · Markets Insider (FinanceWire press release) · [“Award-Winning Developer Jason Colapietro Opens Suede Labs AI’s Long-Awaited SEO Cohort”](https://markets.businessinsider.com/news/currencies/award-winning-developer-jason-colapietro-opens-suede-labs-ai-s-long-awaited-seo-cohort-1036549662)
+
+  <picture><img src="assets/press/business-insider-2026-09-16.jpg" alt="Markets Insider article screenshot of the FinanceWire press release announcing the Suede SEO cohort, September 16, 2026" width="700"></picture>
 - **September 13, 2026** · TechBullion · [Suede Opens Its Widely Anticipated SEO and AI Cohort](https://techbullion.com/suede-opens-its-widely-anticipated-seo-and-ai-cohort/)
+
+  <picture><img src="assets/press/quote-proof.jpg" alt="Jason Colapietro founder quote card: “Proof beats permission.”" width="240"></picture>
 - **July 6, 2026** · Programming Insider · [In the Age of Infinite Content, Spam Is Instant Death](https://programminginsider.com/in-the-age-of-infinite-content-spam-is-instant-death/), by Jason Colapietro
 - **July 3, 2026** · Indie Hackers · In the Age of Infinite Content, Spam Is Instant Death (Indie Hackers), by Jason Colapietro
 
   <picture><img src="https://suedeai.ai/press/indie-hackers-2026-07-03.webp" alt="Indie Hackers article screenshot: In the Age of Infinite Content, Spam Is Instant Death, by Jason Colapietro, July 3, 2026" width="700"></picture>
 - **July 2, 2026** · TechBullion · [Suede Labs AI Opens IP Visibility Audit for Brands, Creators, and Founder-Led Companies](https://techbullion.com/suede-labs-ai-opens-ip-visibility-audit-for-brands-creators-and-founder-led-companies/)
 - **May 25, 2026** · TechBullion · [Suede Labs AI Releases iOS Apps, Codex Skills & Musicians Terminal](https://techbullion.com/jason-colapietros-suede-labs-ai-launches-ios-apps/)
-- **May 9, 2026** · Altcoin Investor · [How AI, Blockchain, and On-Chain IP Are Changing Creator Ownership](https://altcoininvestor.com/ai-blockchain-on-chain-ip-creator-ownership/)
+
+  <picture><img src="assets/press/quote-now-it-exists.jpg" alt="Jason Colapietro founder quote card: “This didn’t exist. Now it does. That’s the story.”" width="240"></picture>
+- **May 9, 2026** · Altcoin Investor · [How AI, Blockchain, and On-Chain IP Are Changing Creator Ownership](https://altcoininvestor.com/ai-blockchain-on-chain-ip-creator-ownership/), by Jason Colapietro
+
+  <picture><img src="assets/press/altcoin-investor-2026-05-09.jpg" alt="Altcoin Investor article headline and byline: How AI, Blockchain, and On-Chain IP Are Changing Creator Ownership, by Jason Colapietro, May 9, 2026" width="700"></picture>
+  <picture><img src="assets/press/jason-colapietro-720.jpg" alt="Jason Colapietro, the article’s author, in a white T-shirt against a black background" width="240"></picture>
 - **Feb 27, 2026** · TechBullion · [Suede Labs Advances in the Avalanche Build Games With Massive Infrastructure Play](https://techbullion.com/suede-labs-advances-in-the-avalanche-build-games-with-massive-infrastructure-play/), syndicated by MEXC News
 - **Feb 9, 2026** · TechBullion · [Best Suno Alternatives in 2026: Suede Labs and Top Competitors](https://techbullion.com/best-suno-alternatives-in-2026-suede-labs-and-top-competitors/)
-- **Jan 7, 2026** · TechBullion · [Suede Labs Brings AI-Powered Creative Tools to Students: The Quiet Revolution in Africa's Classrooms](https://techbullion.com/suede-labs-brings-ai-powered-creative-tools-to-students-the-quiet-revolution-in-africas-classrooms/), syndicated by MEXC News
-- **Dec 15, 2025** · TechBullion · [Suede Labs Launches a Comprehensive On-Chain IP Authentication System](https://techbullion.com/suede-labs-launches-a-comprehensive-on-chain-ip-authentication-system/)
+- **Jan 7, 2026** · TechBullion · [Suede Labs Brings AI-Powered Creative Tools to Students: The Quiet Revolution in Africa’s Classrooms](https://techbullion.com/suede-labs-brings-ai-powered-creative-tools-to-students-the-quiet-revolution-in-africas-classrooms/), syndicated by MEXC News
+
+  <picture><img src="assets/press/quote-reach-further.jpg" alt="Jason Colapietro founder quote card: “Reach further than makes sense. That’s been the whole plan.”" width="240"></picture>
+- **Dec 15, 2025** · TechBullion · [Suede Labs Launches A Comprehensive On-Chain IP Authentication System](https://techbullion.com/suede-labs-launches-a-comprehensive-on-chain-ip-authentication-system/)
+
+  <picture><img src="assets/press/quote-programmable-ownership.jpg" alt="Jason Colapietro founder quote card: “Ownership was always the business model. We just made it programmable.”" width="240"></picture>
 
 Press kit and verified facts for journalists: [suedeai.ai/press](https://suedeai.ai/press). Press contact: [press@suedeai.ai](mailto:press@suedeai.ai).
 
