@@ -5,6 +5,10 @@
 # Jason Colapietro
 
 <p>
+  <a href="https://suedeai.ai/books"><img src="assets/ai-operator-series-bar.png" width="100%" alt="New book release: The AI Operator Series: The Complete Five-Book Box Set by Jason Colapietro. Explore the five-book box set."></a>
+</p>
+
+<p>
   <a href="https://themanifest.com/artificial-intelligence/consulting/deployment/companies/florida"><img src="assets/florida-ai-deployment-ranking.svg" width="380" alt="#1 Palm Beach County · Top 25 in Florida for AI deployment · The Manifest · October 30, 2026"></a><br>
   <strong>AI deployment · The Manifest · October 30, 2026</strong><br>
   Suede SEO is <strong>#1 among listed Palm Beach County-based companies and Top 25 in Florida</strong>.<br>
@@ -16,8 +20,6 @@
 Jason Colapietro is an engineer, author, and the founder and CEO of Suede. He has 54 pull requests merged across 46 open-source repositories he does not maintain, including Jest, Adobe React Spectrum, Backstage and the Polkadot SDK; he has written five books on Amazon in hardcover, paperback, and Kindle, including The Claude Code Bible and Codex in Production; and he has shipped 12 iOS apps under his own Apple developer account. He publishes under the pen name Johnny Suede.
 
 Suede, founded in 2024 in West Palm Beach, Florida, builds and runs the AI agent platforms businesses use to run their work and white-labels them for agencies: [Suede Agent Studio](https://agents.suedeai.ai), [managed AI agents](https://suedeai.ai/managed-ai-agents), and Suede SEO, the GEO, AEO and SEO agency at [seo.suedeai.ai](https://seo.suedeai.ai). Suede has been a member of Claude for Startups, Anthropic's startup program, since October 2026. The [Suede section](#suede) lists everything it does.
-
-**New release · [The AI Operator Series: The Complete Five-Book Box Set](https://suedeai.ai/books)**
 
 <p>
   <a href="https://github.com/search?q=is%3Apr+author%3AJasonColapietro+author%3ASuede-AI+is%3Amerged+-user%3AJasonColapietro+-user%3ASuede-AI&type=pullrequests"><img src="https://img.shields.io/badge/upstream_merges-54_PRs_%2F_46_repos-8250df?labelColor=080808" alt="54 merged upstream pull requests across 46 external repositories"></a>
