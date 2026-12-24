@@ -5,14 +5,14 @@
 # Jason Colapietro
 
 <p>
-  <a href="https://suedeai.ai/books"><img src="assets/ai-operator-series-bar.png" width="100%" alt="New book release: The AI Operator Series: The Complete Five-Book Box Set by Jason Colapietro. Explore the five-book box set."></a>
-</p>
-
-<p>
   <a href="https://themanifest.com/artificial-intelligence/consulting/deployment/companies/florida"><img src="assets/florida-ai-deployment-ranking.svg" width="380" alt="#1 Palm Beach County · Top 25 in Florida for AI deployment · The Manifest · October 30, 2026"></a><br>
   <strong>AI deployment · The Manifest · October 30, 2026</strong><br>
   Suede SEO is <strong>#1 among listed Palm Beach County-based companies and Top 25 in Florida</strong>.<br>
   County position derived from listed locations in The Manifest’s Florida AI Deployment directory. <a href="https://themanifest.com/artificial-intelligence/consulting/deployment/companies/florida">View ranking →</a>
+</p>
+
+<p>
+  <a href="https://suedeai.ai/books"><img src="assets/ai-operator-series-bar.png" width="100%" alt="New book release: The AI Operator Series: The Complete Five-Book Box Set by Jason Colapietro. Explore the five-book box set."></a>
 </p>
 
 **Engineer · Founder and CEO of [Suede](https://suedeai.ai), AI agent platforms for businesses, white-labelled for agencies · author of five books on Amazon in hardcover, paperback, and Kindle · [speaker](https://jasoncolapietro.vip/topics/) · five provisional patent applications (patent pending)**
