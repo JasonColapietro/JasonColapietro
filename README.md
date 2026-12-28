@@ -100,9 +100,9 @@ Available for conference keynotes, panels, fireside chats, podcasts, X Spaces, l
 
 ## Training connected to working examples
 
-Jason Colapietro's [complete personal training gallery](https://jasoncolapietro.com/badges/) contains **39 course credentials across twelve providers**, plus **17 Microsoft Learn training achievements**: 15 module badges and two learning-path trophies. Providers include Claude Academy / Anthropic, Semrush Academy, HubSpot Academy, Google Skills, Databricks Academy, IBM SkillsBuild, Cisco Networking Academy, Hugging Face, AWS Skill Builder and course certificates authorized by IBM, Johns Hopkins University and Microsoft through Coursera. Each record keeps the issuer’s award category and evidence link; company programs and GEAR membership are listed separately.
+Jason Colapietro's [complete personal training gallery](https://jasoncolapietro.com/badges/) contains **39 course credentials across twelve providers**, plus **17 Microsoft Learn training achievements**: 15 module badges and two learning-path trophies. Providers include Claude Academy / Anthropic, Semrush Academy, HubSpot Academy, Google Skills, Databricks Academy, IBM SkillsBuild, Cisco Networking Academy, Hugging Face, AWS Skill Builder and course certificates authorized by IBM, Johns Hopkins University and Microsoft. Each record keeps the issuer’s award category and evidence link; company programs and GEAR membership are listed separately.
 
-The December 19–26, 2026 course completions include healthcare IT and patient safety (Johns Hopkins University), enterprise AI discovery and integration (IBM), and healthcare technology systems and automation (Microsoft), all authorized by the respective institutions through Coursera. The individual course certificates are listed below, with Coursera verification links.
+The December 19–26, 2026 course completions include healthcare IT and patient safety (Johns Hopkins University), enterprise AI discovery and integration (IBM), and healthcare technology systems and automation (Microsoft), all authorized by the respective institutions as online courses. The individual course certificates are listed below with verification links.
 
 Jason Colapietro connects issued personal training records to inspectable implementation work at Suede. The [qualifications sheet](https://seo.suedeai.ai/qualifications) names the relevant records, deliverables and first engagement scopes. The [working demonstrations](https://seo.suedeai.ai/demonstrations) include source, repeatable commands and a dated result for each lane.
 
@@ -152,14 +152,14 @@ Credential profiles: [full badge gallery](https://jasoncolapietro.com/badges/) �
 | Claude Academy / Anthropic | [AI Fluency for creative work](https://academy.claude.com/verify/b5d975bd146c17f00feace930bd4d9c7) | Course completion badge |
 | Claude Academy / Anthropic | [AI Fluency for small businesses](https://academy.claude.com/verify/72ac75fcba44c58df463e8c4c5cef9aa) | Course completion badge |
 | Claude Academy / Anthropic | [Teaching AI Fluency](https://academy.claude.com/verify/e912cc98cafeee7741331aa2abc04550) | Course completion badge |
-| Coursera / IBM | [Designing Enterprise Solutions and Integration Patterns](https://coursera.org/verify/5XNMFHH0CM6G) | Course certificate |
-| Coursera / Johns Hopkins University | [Health Information Technology Fundamentals](https://coursera.org/verify/2LPD0QXUWO4C) | Course certificate |
-| Coursera / Johns Hopkins University | [The Critical Role of IT Support Staff in Healthcare](https://coursera.org/verify/JA8FD4RCH6DU) | Course certificate |
-| Coursera / Johns Hopkins University | [Operations and Patient Safety for Healthcare IT Staff](https://coursera.org/verify/WPCZKNY4R5WY) | Course certificate |
-| Coursera / IBM | [Technical Discovery and Requirements for Enterprise AI](https://coursera.org/verify/VBNWOUJRQKZ1) | Course certificate |
-| Coursera / Microsoft | [Launch Your Healthcare Technology Career](https://coursera.org/verify/FRPDL5HGTHST) | Course certificate |
-| Coursera / Microsoft | [Healthcare Systems Integration & Automation](https://coursera.org/verify/R2PUWOM2SRH7) | Course certificate |
-| Coursera / Microsoft | [Build Healthcare Capstone Project](https://coursera.org/verify/SJDBHEW9SZP2) | Course certificate |
+| IBM | [Designing Enterprise Solutions and Integration Patterns](https://coursera.org/verify/5XNMFHH0CM6G) | Course certificate |
+| Johns Hopkins University | [Health Information Technology Fundamentals](https://coursera.org/verify/2LPD0QXUWO4C) | Course certificate |
+| Johns Hopkins University | [The Critical Role of IT Support Staff in Healthcare](https://coursera.org/verify/JA8FD4RCH6DU) | Course certificate |
+| Johns Hopkins University | [Operations and Patient Safety for Healthcare IT Staff](https://coursera.org/verify/WPCZKNY4R5WY) | Course certificate |
+| IBM | [Technical Discovery and Requirements for Enterprise AI](https://coursera.org/verify/VBNWOUJRQKZ1) | Course certificate |
+| Microsoft | [Launch Your Healthcare Technology Career](https://coursera.org/verify/FRPDL5HGTHST) | Course certificate |
+| Microsoft | [Healthcare Systems Integration & Automation](https://coursera.org/verify/R2PUWOM2SRH7) | Course certificate |
+| Microsoft | [Build Healthcare Capstone Project](https://coursera.org/verify/SJDBHEW9SZP2) | Course certificate |
 | Microsoft Learn | [Integrate custom tools into your agent](https://learn.microsoft.com/en-us/users/jasoncolapietro-8734/achievements/print/xpwwcu6y) | Training module achievement badge |
 | Microsoft Learn | [Integrate MCP Tools with Azure AI Agents](https://learn.microsoft.com/en-us/users/jasoncolapietro-8734/achievements/print/crlljl59) | Training module achievement badge |
 | Microsoft Learn | [Build knowledge-enhanced AI agents with Foundry IQ](https://learn.microsoft.com/en-us/users/jasoncolapietro-8734/achievements/print/egvv2hvp) | Training module achievement badge |
