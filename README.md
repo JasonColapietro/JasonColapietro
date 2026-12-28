@@ -26,7 +26,7 @@ Suede, founded in 2024 in West Palm Beach, Florida, builds and runs the AI agent
   <a href="#books"><img src="https://img.shields.io/badge/books-5_hardcover_paperback_Kindle-ff9900?labelColor=080808" alt="5 books on Amazon in hardcover, paperback, and Kindle"></a>
   <a href="https://apps.apple.com/us/developer/jason-colapietro/id1895958699"><img src="https://img.shields.io/badge/iOS_apps-12-c8a96e?labelColor=080808" alt="12 iOS apps"></a>
   <a href="#apps"><img src="https://img.shields.io/badge/Android_apps-8-3ddc84?labelColor=080808" alt="8 Android apps"></a>
-  <a href="#training-connected-to-working-examples"><img src="https://img.shields.io/badge/credentials-21_courses_%2B_17_Microsoft_Learn-c8a96e?labelColor=080808" alt="21 course credentials and 17 Microsoft Learn achievements"></a>
+  <a href="#training-connected-to-working-examples"><img src="https://img.shields.io/badge/credentials-39_courses_%2B_17_Microsoft_Learn-c8a96e?labelColor=080808" alt="39 course credentials and 17 Microsoft Learn achievements"></a>
   <a href="#programs"><img src="https://img.shields.io/badge/Claude_for_Startups-member-d97757?labelColor=080808" alt="Member of Claude for Startups, Anthropic's startup program"></a>
   <a href="#programs"><img src="https://img.shields.io/badge/Google_Cloud_Partner_Advantage-Partner-4285f4?labelColor=080808" alt="Member of Google Cloud Partner Advantage"></a>
 </p>
@@ -100,7 +100,9 @@ Available for conference keynotes, panels, fireside chats, podcasts, X Spaces, l
 
 ## Training connected to working examples
 
-Jason Colapietro's [complete personal training gallery](https://jasoncolapietro.com/badges/) contains **21 course credentials across eight providers**, plus **17 Microsoft Learn training achievements**: 15 module badges and two learning-path trophies. Providers include Claude Academy / Anthropic, Semrush Academy, HubSpot Academy, Google Skills, Databricks Academy, IBM SkillsBuild, Hugging Face and AWS Skill Builder. Each record keeps the issuer’s award category and evidence link; company programs and GEAR membership are listed separately.
+Jason Colapietro's [complete personal training gallery](https://jasoncolapietro.com/badges/) contains **39 course credentials across twelve providers**, plus **17 Microsoft Learn training achievements**: 15 module badges and two learning-path trophies. Providers include Claude Academy / Anthropic, Semrush Academy, HubSpot Academy, Google Skills, Databricks Academy, IBM SkillsBuild, Cisco Networking Academy, Hugging Face, AWS Skill Builder and course certificates authorized by IBM, Johns Hopkins University and Microsoft through Coursera. Each record keeps the issuer’s award category and evidence link; company programs and GEAR membership are listed separately.
+
+The December 19–26, 2026 course completions include healthcare IT and patient safety (Johns Hopkins University), enterprise AI discovery and integration (IBM), and healthcare technology systems and automation (Microsoft), all authorized by the respective institutions through Coursera. The individual course certificates are listed below, with Coursera verification links.
 
 Jason Colapietro connects issued personal training records to inspectable implementation work at Suede. The [qualifications sheet](https://seo.suedeai.ai/qualifications) names the relevant records, deliverables and first engagement scopes. The [working demonstrations](https://seo.suedeai.ai/demonstrations) include source, repeatable commands and a dated result for each lane.
 
@@ -115,7 +117,7 @@ The [issued training inventory](https://seo.suedeai.ai/evidence#training-credent
 Credential profiles: [full badge gallery](https://jasoncolapietro.com/badges/) · [Microsoft Learn achievements](https://learn.microsoft.com/en-us/users/jasoncolapietro-8734/achievements) · [Credly](https://www.credly.com/users/jason-colapietro/badges/credly) · [AWS Skills Profile](https://skillsprofile.skillbuilder.aws/user/jasoncolapietro/certification-badges) · [Hugging Face](https://huggingface.co/jasoncolapietro) · [Google Developer profile](https://me.developers.google.com/u/101508597028441586213).
 
 <details>
-<summary>All 21 course credentials and 17 Microsoft Learn achievements, with provider records</summary>
+<summary>All 39 course credentials and 17 Microsoft Learn achievements, with provider records</summary>
 
 | Provider | Credential | Type |
 |---|---|---|
@@ -133,13 +135,31 @@ Credential profiles: [full badge gallery](https://jasoncolapietro.com/badges/) �
 | Semrush Academy | [On-Page SEO and AI Search Essentials with Semrush](https://static.semrush.com/academy/certificates/9ab922478c/jason-colapietro_25.png) | Certificate of achievement |
 | Semrush Academy | [Keyword Research Essentials with Semrush](https://static.semrush.com/academy/certificates/582a65c1b2/jason-colapietro_25.png) | Certificate of achievement |
 | Semrush Academy | [Local SEO Essentials with Semrush](https://static.semrush.com/academy/certificates/208fabd2f0/jason-colapietro_25.png) | Certificate of achievement |
-| HubSpot Academy | [AEO Fundamentals](https://seo.suedeai.ai/evidence#training-credentials) | Certification |
-| Google Cloud / Google Skills | [Introduction to Large Language Models](https://seo.suedeai.ai/evidence#training-credentials) | Course completion badge |
-| Google Cloud / Google Skills | [Introduction to Generative AI](https://seo.suedeai.ai/evidence#training-credentials) | Course completion badge |
+| HubSpot Academy | [AEO Fundamentals](https://jasoncolapietro.com/badges/) | Certification |
+| Google Cloud / Google Skills | [Introduction to Large Language Models](https://jasoncolapietro.com/badges/) | Course completion badge |
+| Google Cloud / Google Skills | [Introduction to Generative AI](https://jasoncolapietro.com/badges/) | Course completion badge |
 | Databricks Academy | [Academy Accreditation - Generative AI Fundamentals](https://credentials.databricks.com/5589da4e-cdf8-4032-a004-8af8dc9eed9b) | Academy accreditation badge |
 | IBM SkillsBuild | [Craft Precise Prompts for AI Models](https://www.credly.com/badges/5ddf36c2-fd1e-449d-b388-aa15fb07d242/public_url) | Digital credential |
+| IBM SkillsBuild | [Build an AI Agent](https://www.credly.com/badges/c361ae24-78e5-4a4f-9fb9-e95dbd6978c4/public_url) | Digital credential |
+| IBM SkillsBuild | [Web Development Fundamentals](https://www.credly.com/badges/eb240921-be99-4f60-bbfc-d889713c683c/public_url) | Digital credential |
+| IBM SkillsBuild | [AI Literacy](https://www.credly.com/badges/113e8e6a-e45b-4986-953f-febac7ff15bf/public_url) | Digital credential |
+| IBM SkillsBuild | [Data Fundamentals](https://www.credly.com/badges/7b5a0b76-de11-463a-bec9-0ac45f6c6e26/public_url) | Digital credential |
+| Cisco Networking Academy | [Data Analytics Essentials](https://www.credly.com/badges/d4165ca7-51e4-4c79-9c2c-4e9d52979026/public_url) | Course completion badge |
+| Cisco Networking Academy | [Introduction to Cybersecurity](https://www.credly.com/badges/7e59b626-4235-454f-b184-1d3d73b90e39/public_url) | Course completion badge |
+| Cisco Networking Academy | [Introduction to Data Science](https://www.credly.com/badges/3c144df4-22d4-4cf8-903e-34c1d42ce49c/public_url) | Course completion badge |
 | Hugging Face | [Fundamentals of Agents](https://huggingface.co/datasets/agents-course/certificates/resolve/main/certificates/jasoncolapietro/2026-10-22.png) | Course certificate of achievement |
-| AWS Skill Builder | [Amazon Bedrock Getting Started](https://seo.suedeai.ai/assets/credentials/aws-bedrock-completion.png) | Course completion certificate |
+| AWS Skill Builder | [Amazon Bedrock Getting Started](https://suedeai.ai/seo/assets/credentials/aws-bedrock-completion.png) | Course completion certificate |
+| Claude Academy / Anthropic | [AI Fluency for creative work](https://academy.claude.com/verify/b5d975bd146c17f00feace930bd4d9c7) | Course completion badge |
+| Claude Academy / Anthropic | [AI Fluency for small businesses](https://academy.claude.com/verify/72ac75fcba44c58df463e8c4c5cef9aa) | Course completion badge |
+| Claude Academy / Anthropic | [Teaching AI Fluency](https://academy.claude.com/verify/e912cc98cafeee7741331aa2abc04550) | Course completion badge |
+| Coursera / IBM | [Designing Enterprise Solutions and Integration Patterns](https://coursera.org/verify/5XNMFHH0CM6G) | Course certificate |
+| Coursera / Johns Hopkins University | [Health Information Technology Fundamentals](https://coursera.org/verify/2LPD0QXUWO4C) | Course certificate |
+| Coursera / Johns Hopkins University | [The Critical Role of IT Support Staff in Healthcare](https://coursera.org/verify/JA8FD4RCH6DU) | Course certificate |
+| Coursera / Johns Hopkins University | [Operations and Patient Safety for Healthcare IT Staff](https://coursera.org/verify/WPCZKNY4R5WY) | Course certificate |
+| Coursera / IBM | [Technical Discovery and Requirements for Enterprise AI](https://coursera.org/verify/VBNWOUJRQKZ1) | Course certificate |
+| Coursera / Microsoft | [Launch Your Healthcare Technology Career](https://coursera.org/verify/FRPDL5HGTHST) | Course certificate |
+| Coursera / Microsoft | [Healthcare Systems Integration & Automation](https://coursera.org/verify/R2PUWOM2SRH7) | Course certificate |
+| Coursera / Microsoft | [Build Healthcare Capstone Project](https://coursera.org/verify/SJDBHEW9SZP2) | Course certificate |
 | Microsoft Learn | [Integrate custom tools into your agent](https://learn.microsoft.com/en-us/users/jasoncolapietro-8734/achievements/print/xpwwcu6y) | Training module achievement badge |
 | Microsoft Learn | [Integrate MCP Tools with Azure AI Agents](https://learn.microsoft.com/en-us/users/jasoncolapietro-8734/achievements/print/crlljl59) | Training module achievement badge |
 | Microsoft Learn | [Build knowledge-enhanced AI agents with Foundry IQ](https://learn.microsoft.com/en-us/users/jasoncolapietro-8734/achievements/print/egvv2hvp) | Training module achievement badge |
@@ -453,7 +473,7 @@ Jason Colapietro has five provisional patent applications on file with the USPTO
 
 ### What certifications does Jason Colapietro hold?
 
-He holds 21 course credentials across eight providers, including nine Claude Academy courses from Anthropic, five Semrush Academy certificates and HubSpot Academy's AEO Fundamentals certification, plus 17 Microsoft Learn achievements on AI agents and Microsoft Foundry. Each one is listed with its provider record under [Training](#training-connected-to-working-examples) and at [jasoncolapietro.com/badges](https://jasoncolapietro.com/badges/).
+He holds 39 course credentials across eight providers, including nine Claude Academy courses from Anthropic, five Semrush Academy certificates and HubSpot Academy's AEO Fundamentals certification, plus 17 Microsoft Learn achievements on AI agents and Microsoft Foundry. Each one is listed with its provider record under [Training](#training-connected-to-working-examples) and at [jasoncolapietro.com/badges](https://jasoncolapietro.com/badges/).
 
 ### What does Jason Colapietro speak about?
 
